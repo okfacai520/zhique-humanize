@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.bak
+.venv/
+venv/
+node_modules/
+*.log
+output/
