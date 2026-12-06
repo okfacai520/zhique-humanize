@@ -287,6 +287,7 @@ examples/                 # 一正一反，可直接跑
 ## 相关
 
 - 检测站：[腾讯朱雀 AI 检测](https://matrix.tencent.com/ai-detect)
+- 做教程、给客户发操作说明时用：[windows-step-recorder](https://github.com/okfacai520/windows-step-recorder) —— Windows 自动截图 + 点击标注，一键导出 Word 图文教程
 - 如果你也在做中文写作工具，欢迎对照 [`references/爆款解剖_9篇.md`](references/爆款解剖_9篇.md) 的结构拆解
 
 ## License
